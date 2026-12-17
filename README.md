@@ -49,6 +49,10 @@ To adapt it to another machine, edit the `MACHINE INTERFACE` page at the top of
 | `basic2650-fr.md` | user manual (French) |
 | `LICENSE` | the Unlicense |
 
+## Ressouces
+most of the programs from this web site: http://vintage-basic.net/games.html works
+superstartek.bas is too big to fit the memory.
+
 ## License
 Public domain, see `LICENSE` ([the Unlicense](https://unlicense.org/)): free for all.
 PIPBUG and `as2650` are not part of this project and not covered by this license.
